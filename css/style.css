@@ -1,0 +1,241 @@
+/* Base Reset & Fonts */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background-color: #f4f7f6;
+    /* 清潔感のある薄いグレー */
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Container */
+.main-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 78, 146, 0.1);
+    /* 青みがかった影 */
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #004e92;
+    /* ERAPRO Blue */
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.description {
+    font-size: 0.9rem;
+    color: #444;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    color: #004e92;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.label-jp {
+    font-size: 0.8rem;
+    color: #888;
+    font-weight: normal;
+    margin-left: 8px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.3s ease;
+    background-color: #fcfcfc;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    border-color: #004e92;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 78, 146, 0.1);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.help-text {
+    font-size: 0.8rem;
+    color: #999;
+    margin-top: 5px;
+}
+
+/* Button */
+.btn-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #004e92 0%, #000428 100%);
+    /* 深みのあるグラデーション */
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    letter-spacing: 1px;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 78, 146, 0.3);
+}
+
+/* Link */
+.link-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.link-text {
+    color: #666;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s;
+}
+
+.link-text:hover {
+    color: #004e92;
+    border-bottom: 1px solid #004e92;
+}
+
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    border-left: 5px solid #004e92;
+    /* ERAPRO Blue Accent */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.name {
+    font-size: 1.4rem;
+    color: #004e92;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: bold;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.story {
+    font-size: 0.9rem;
+    color: #444;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    height: 60px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+.label {
+    font-size: 0.7rem;
+    color: #999;
+    margin-bottom: 2px;
+}
+
+.card-footer {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.btn-edit,
+.btn-delete {
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+.btn-edit {
+    background-color: #f0f4f8;
+    color: #004e92;
+}
+
+.btn-edit:hover {
+    background-color: #dbe4ef;
+}
+
+.btn-delete {
+    background-color: #fff0f0;
+    color: #d9534f;
+}
+
+.btn-delete:hover {
+    background-color: #ffe0e0;
+}
